@@ -1,4 +1,4 @@
-# praticeSecurity1 스프링부트 인증·인가 (1부 API KEY, 1~17강)
+# practiceSecurity1 스프링부트 인증·인가 (1부 API KEY, 1~17강)
 
 - 수업: https://www.slog.gg/p/14181
 - 참고 코드: [jhs512/p-14181-2](https://github.com/jhs512/p-14181-2)
